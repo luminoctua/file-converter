@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f2f0e9">
+    <title>File Editor — Convert files</title>
+    <link rel="stylesheet" href="styles/themes.css">
+    <link rel="stylesheet" href="styles/styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="page-header">
+        <p class="eyebrow">FILE EDITOR <span>LOCAL CONVERSION STUDIO</span></p>
+        <h1>Upload file here</h1>
+        <p class="intro">Drop in a batch, choose an output for each file, and convert on this device.</p>
+      </header>
+
+      <section id="drop-zone" class="drop-zone" aria-label="Upload files">
+        <input id="file-input" type="file" multiple hidden>
+        <div class="drop-mark" aria-hidden="true">↑</div>
+        <p class="drop-title">Drag and drop your files here</p>
+        <p class="drop-hint">Images, video, audio, and vector or layered files</p>
+        <button id="browse-button" class="button button-outline" type="button">Browse files</button>
+      </section>
+
+      <section id="files-area" class="files-area" aria-live="polite" hidden>
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">YOUR FILES</p>
+            <h2>Choose output formats</h2>
+          </div>
+          <button id="add-files-button" class="button button-quiet" type="button">Add files</button>
+        </div>
+        <div id="media-groups" class="media-groups"></div>
+        <p id="unsupported-note" class="unsupported-note" hidden></p>
+      </section>
+
+      <section class="conversion-area">
+        <div class="destination-row">
+          <div>
+            <span class="destination-label">Download destination</span>
+            <span id="destination-status" class="destination-status">Browser-managed Downloads folder</span>
+          </div>
+        </div>
+
+        <div id="progress-area" class="progress-area" hidden>
+          <div class="progress-heading">
+            <span id="progress-status">Preparing conversion…</span>
+            <span id="progress-count">0 / 0</span>
+          </div>
+          <progress id="progress-bar" max="100" value="0">0%</progress>
+          <div id="conversion-results" class="conversion-results" aria-live="polite"></div>
+          <button id="download-button" class="button button-primary" type="button" hidden>Download converted files</button>
+        </div>
+
+        <button id="convert-button" class="button button-primary convert-button" type="button" disabled>Convert</button>
+      </section>
+
+      <footer class="page-footer">
+        <span>Files are processed locally and are not uploaded to a remote service.</span>
+        <span id="converter-note">AI (.ai) output is PDF-compatible; rasterized artwork may be flattened.</span>
+      </footer>
+    </main>
+  </body>
+</html>

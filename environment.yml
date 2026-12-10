@@ -1,0 +1,9 @@
+name: file-editor
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pillow
+  - cairosvg
+  - ffmpeg
+  - imagemagick

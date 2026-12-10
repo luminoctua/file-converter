@@ -1,0 +1,46 @@
+:root {
+  color-scheme: light;
+  --ink: #171713;
+  --paper: #f2f0e9;
+  --pink: #b64767;
+  --line: #c9c7be;
+  --muted: #77776f;
+  --control-surface: #fff;
+  --dialog-backdrop: rgba(23, 23, 19, .88);
+  --image-control-background: rgba(23, 23, 19, .7);
+  --image-overlay: rgba(0, 0, 0, .75);
+  --image-overlay-strong: rgba(0, 0, 0, .8);
+  --sidebar-shadow: rgba(0, 0, 0, .12);
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --ink: #cbc9bc;
+  --paper: #232221;
+  --pink: #d76786;
+  --line: #4a4942;
+  --muted: #929089;
+  --control-surface: #292925;
+  --dialog-backdrop: rgba(0, 0, 0, .9);
+  --image-control-background: rgba(0, 0, 0, .7);
+  --image-overlay: rgba(0, 0, 0, .75);
+  --image-overlay-strong: rgba(0, 0, 0, .82);
+  --sidebar-shadow: rgba(0, 0, 0, .4);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    color-scheme: dark;
+    --ink: #cbc9bc;
+    --paper: #232221;
+    --pink: #d76786;
+    --line: #4a4942;
+    --muted: #929089;
+    --control-surface: #292925;
+    --dialog-backdrop: rgba(0, 0, 0, .9);
+    --image-control-background: rgba(0, 0, 0, .7);
+    --image-overlay: rgba(0, 0, 0, .75);
+    --image-overlay-strong: rgba(0, 0, 0, .82);
+    --sidebar-shadow: rgba(0, 0, 0, .4);
+  }
+}
